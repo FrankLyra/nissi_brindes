@@ -1,0 +1,3 @@
+import ContactForm from './form';
+export const metadata={title:'Contato'};
+export default function Page(){return <section className="section wrap contact"><div><p className="eyebrow">CONTATO</p><h1>Vamos<br/><em>conversar?</em></h1><p className="lead">Conte sua ideia, tire suas dúvidas ou peça informações sobre os chaveiros.</p><div className="contact-details"><p><strong>WhatsApp · William Monteiro</strong><br/><a href="https://wa.me/5511940277179">+55 11 94027-7179 ↗</a></p><p><strong>Endereço</strong><br/>Rua Padre João Álvares, 548<br/>Vila Renata, Guarulhos – SP</p></div></div><ContactForm/></section>}
